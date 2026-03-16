@@ -8,19 +8,51 @@
 <body>
     <h1>Switch Statement</h1>
 
+    <button class="btn btn-info" onclick="teamRank()">Rank</button>
+    <script>
+        
+        function teamRank(){
+            var rank = "1st";
+
+            switch(true){
+                case (rank === "1st"):
+                    message = "Champions!";
+                    break;
+                 case (rank === "2nd"):
+                    message = "2nd placer!";
+                    break;
+                 case (rank === "3rd"):
+                    message = "3rd placer!";
+                    break;
+                 case (rank === "4th"):
+                    message = "4th placer!";
+                    break;
+                
+                
+                 
+            }
+            alert(message);
+        }
+    </script>
+
     <script>
         let team = "Red"; //string
 
-        switch(tem){
+        switch(team){
             case "Red" :
                 alert("Go Red Bulldogs");
                 break;
             case "Blue" :
                 alert("Blue Bears!");
+                break;
             case "Green" :
                 alert("go Green Hornets");
+                break;
             case "Yellow" :
                 alert("Go Yellow Tigers! LABAN");
+                break;
+            default:
+                alert("Team could not be determined")
         }
     </script>
 </body>
